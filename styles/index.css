@@ -1,0 +1,90 @@
+body {
+    max-width: 100%;
+    min-width: 320px;
+}
+body * {transition:all 0.5s;}
+
+main {
+    width:440px; height: 950px;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding:87px 20px;
+    display:flex; flex-flow: column nowrap; gap:40px;
+}
+main .header {
+    display: flex; align-items: center; justify-content: space-between;
+    border:2px solid #9BB8CD;
+    border-radius: 20px;
+    padding:20px;
+}
+main .header h1 {
+    font-size: 1.125rem; font-weight: 500;
+    color:#22668D;
+}
+main .header #refresh_btn {
+    width:30px;
+}
+main .header #refresh_btn img {width:100%}
+
+main .city_temp {
+    display: flex; gap:80px; align-items: center;
+    margin:0 auto;
+}
+main .city_temp h2 {
+    font-size:1.5rem; font-weight: 600;
+}
+main .city_temp > p {
+    font-size: 1.25rem;
+}
+
+main .weather_content {
+    padding:20px; width:max-content; margin:0 auto;
+    display: flex; flex-flow: column nowrap; gap:10px;
+    border-radius: 20px;
+    box-shadow:1px 1px 4px rgba(34,102,141,0.1);
+}
+main .weather_content > p {
+    font-size: 1.25rem;
+}
+main .weather_content > p em {
+    font-size: 1.5rem; font-weight: 700;
+    color:#22668D;
+}
+main .weather_content > p span {
+    font-size: 0.875rem;
+    color:#9BB8CD;
+}
+
+main .weather_icon {}
+main .weather_icon img {width:100%;}
+
+main #weather_more {font-size: 0.875rem;}
+
+
+
+/* 미디어쿼리 */
+@media screen and (max-width:767px) {
+    main {
+        padding:87px 40px;
+    }
+    main .city_temp {
+        flex-flow: column nowrap; gap:10px;
+    }
+    main .header h1 {font-size: 1rem;}
+    main .city_temp h2 {font-size: 1.125rem;}
+    main .city_temp > p {font-size: 1rem;}
+    main .weather_content > p {font-size: 1rem;}
+    main .weather_content > p em {font-size: 1.25rem;}
+}
+
+
+@media screen and (max-width:1024px) {
+    main {
+        padding:87px 40px;
+    }
+    main .header h1 {font-size: 1rem;}
+    main .city_temp h2 {font-size: 1.25rem;}
+    main .city_temp > p {font-size: 1.125rem;}
+}

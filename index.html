@@ -4,8 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>오늘의 날씨</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <script src="./scripts/weather.js" defer></script>
 </head>
 <body>
-    
+    <main>
+        <div class="header">
+            <h1>오늘의 날씨</h1>
+            <button type="button" id="refresh_btn" title="새로고침"><img src="./images/refresh.png" alt="날씨새로고침"></button>
+        </div>
+        <div class="weather"><!-- js 출력위치 --></div>
+        <div class="city_temp">
+            <h2>Seoul</h2>
+            <p>24°C</p>
+        </div>
+        <div class="weather_content">
+            <p>오늘 서울은 <em>맑음</em>입니다</p>
+            <p><span>양산과 선크림을 필수로 챙겨주세요</span></p>
+        </div>
+        <div class="weather_icon">
+            <img src="./images/sun.png" alt="날씨맑음">
+        </div>
+        <button type="button" id="weather_more">날씨 더보기</button>
+    </main>
 </body>
 </html>
